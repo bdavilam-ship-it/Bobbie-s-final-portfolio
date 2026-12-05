@@ -1,0 +1,49 @@
+/* CSS by Bobbie Davila Munoz */
+
+/* Color Palette
+background= #f8c7cc
+nav= #3bb4c4
+text= #93b7be
+accent= #a25d8f
+card= #ffffbe
+*/
+
+/* GLOBAL STYLES MOBILE FIRST */
+body {
+     font-family: Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f8c7cc;
+    color: #93b7be;
+    min-width:500px;
+    display:grid;
+    grid-template-columns:1fr;
+}
+nav ul {
+    display:flex;
+    justify-content: space-evenly;
+    list-style: none;   
+}
+a {
+    display:block;
+    background-color:#3bb4c4;
+    color:#a25d8f;
+    padding:1rem 2rem;
+    text-decoration:none;
+    text-align:center;
+}
+a:hover {
+    color:#ffffbe;
+    background-color:#a25d8f;
+}
+@media screen and (min-width:600px){
+  body{
+    grid-template-columns:1fr 1fr;
+    background-color:#ffffbe;
+}  
+}
+@media screen and (min-width:800px){
+    body{
+    grid-template-columns:1fr 1fr 1fr;
+    background-color:#a25d8f;
+}  
+}
